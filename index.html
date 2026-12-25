@@ -1,13 +1,11 @@
 <!DOCTYPE html>
-<html>
+<html lang="es">
 
 <head>
     <title>CV - Carlos López</title>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="stylesheets/styles.css">
-    <!-- Leaflet CSS -->
-    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
 </head>
 
     <body>
@@ -24,16 +22,14 @@
             <li><a href="#cont-resumen">Resumen</a></li>
             <li><a href="#cont-skills">Habilidades</a></li>
             <li><a href="#cont-proyectos">Proyectos</a></li>
-            <li><a href="#multimedia">Multimedia</a></li>
             <li><a href="#testimonios">Testimonios</a></li>
-            <li><a href="#contacto-formulario">Formulario</a></li>
         </ul>
     </nav>
     <section id="cont-contacto">
     <h2 class="subtitle">Contacto</h2>
         <ul>
             <li><strong>E-Mail:</strong> <a href="mailto:carlopez@espol.edu.ec">carlopez@espol.edu.ec</a></li>
-            <li><strong>LinkedIn:</strong> <a href="https://linkedin.com/in/carlopez" target="_blank" rel="noopener">linkedin.com/in/carlopez</a></li>
+            <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/carlos-l%C3%B3pez-p%C3%A9rez-3286b8333/" target="_blank" rel="noopener">Carlos López Pérez</a></li>
             <li><strong>Teléfono:</strong> <a href="tel:+593994467985">+593 994 467 985</a></li>
         </ul>
     </section>
@@ -60,6 +56,7 @@
     <section id="cont-proyectos">
     <h2 class="subtitle">Proyectos Destacados</h2>
         <ul>
+            <li><strong><a href="http://kamilnova.com" target="_blank" rel="noopener">Kamilnova</a>:</strong> Sitio web en PHP con catálogo de productos, fichas de detalle y contacto para una empresa de nutrición de peces.</li>
             <li><strong>GeneradorHorarios:</strong> Una página web que permite a estudiantes de la ESPOL construir sus horarios de clases antes de matricularse. Proyecto colaborativo en desarrollo.</li>
             <li><strong>MEDCONTROL:</strong> Aplicación móvil para la gestión de medicinas, citas médicas y aspectos relacionados con la salud.</li>
             <li><strong>Circuito:</strong> Página web interactiva para calcular corriente total, resistencia total y voltaje de circuitos preestablecidos.</li>
@@ -70,6 +67,11 @@
                 <th scope="col"></th>
                 <th scope="col">Frontend</th>
                 <th scope="col">Backend</th>
+            </tr>
+            <tr>
+                <th scope="row">Kamilnova</th>
+                <td>HTML, CSS, JavaScript</td>
+                <td>PHP</td>
             </tr>
             <tr>
                 <th scope="row">GeneradorHorarios</th>
@@ -87,21 +89,6 @@
                 <td>-</td>
             </tr>
         </table>
-    </section>
-    <section id="multimedia">
-    <h2 class="subtitle">Multimedia</h2>
-        <div>
-            <h3>Mapa de Ubicación</h3>
-            <div id="map" style="height:300px; width:100%; margin-bottom:1em;"></div>
-        </div>
-        <div>
-            <h3>Proyectos en Acción</h3>
-            <img src="https://picsum.photos/400/200?random=1" alt="Proyectos de desarrollo web y aplicaciones" style="max-width:100%; border-radius:8px;" />
-        </div>
-        <div>
-            <h3>Video de YouTube</h3>
-            <iframe width="400" height="225" src="https://www.youtube.com/embed/tysmwGx7TNU" title="Video de ejemplo" frameborder="0" allowfullscreen></iframe>
-        </div>
     </section>
     <section id="testimonios" aria-labelledby="titulo-testimonios">
     <h2 id="titulo-testimonios" class="subtitle">Testimonios</h2>
@@ -130,48 +117,6 @@
             Laura colaboró en proyectos estratégicos y valora su responsabilidad y capacidad para cumplir objetivos.</p>
     </article>
     </section>
-    <section id="contacto-formulario">
-    <h2 class="subtitle">Formulario de Contacto</h2>
-    <form action="#" method="post">
-            <label for="nombre">Nombre:</label>
-            <input type="text" id="nombre" name="nombre" required>
-            <label for="motivo">Motivo de contacto:</label>
-            <select id="motivo" name="motivo" required>
-                <option value="">Seleccione una opción</option>
-                <option value="consulta">Consulta</option>
-                <option value="propuesta">Propuesta laboral</option>
-                <option value="otro">Otro</option>
-            </select>
-            <fieldset>
-                <legend>Preferencia de contacto</legend>
-                <label><input type="radio" name="preferencia" value="email" required> E-mail</label>
-                <label><input type="radio" name="preferencia" value="telefono"> Teléfono</label>
-                <label><input type="radio" name="preferencia" value="whatsapp"> WhatsApp</label>
-            </fieldset>
-            <fieldset>
-                <legend>Áreas de interés</legend>
-                <label><input type="checkbox" name="intereses" value="desarrollo"> Desarrollo Web</label>
-                <label><input type="checkbox" name="intereses" value="diseño"> Diseño UI/UX</label>
-                <label><input type="checkbox" name="intereses" value="data"> Ciencia de Datos</label>
-                <label><input type="checkbox" name="intereses" value="otros"> Otros</label>
-            </fieldset>
-            <label for="mensaje">Mensaje:</label>
-            <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
-            <button type="submit">Enviar</button>
-        </form>
-    </section>
-    <!-- Leaflet JS -->
-    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
-    <script>
-        var map = L.map('map').setView([-2.148, -79.964], 13);
-        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-            maxZoom: 19,
-            attribution: '© OpenStreetMap contributors'
-        }).addTo(map);
-        L.marker([-2.148, -79.964]).addTo(map)
-            .bindPopup('Ubicación de ejemplo')
-            .openPopup();
-    </script>
     <footer>
         <p>&copy; 2025 Carlos Luis López Pérez. Todos los derechos reservados. | Contacto: carlopez@espol.edu.ec</p>
     </footer>
